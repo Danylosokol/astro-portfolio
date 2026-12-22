@@ -1,5 +1,5 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 import Container from "@components/Container.astro";
 import { SKILLS } from "@consts";
 import moment from "moment";
@@ -10,7 +10,7 @@ const allExperience = (await getCollection("experience")).sort(
 );
 const experience = await Promise.all(
   allExperience.map(async (item) => {
-    const { Content } = await item.render();
+    const { Content } = await render(item);
     return { ...item, Content };
   })
 );
@@ -19,18 +19,18 @@ const experience = await Promise.all(
 <section class="mb-40">
   <Container>
     <h2 class="font-semibold text-4xl mb-8">Experience</h2>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] items-start gap-10">
       <section
         class="experience-section border border-dashed border-secondary pt-5 pb-10 px-5 overflow-hidden"
       >
         <div class="flex flex-col gap-y-12">
           {
             experience.map((job) => (
-              <div class="experience-item flex items-start lg:gap-x-6 gap-x-4 max-w-2xl relative before:absolute before:bottom-0 before:top-[5.5rem] before:left-7 before:w-[1px] before:h-[calc(100%-50px)] before:bg-secondary opacity-0 transform translate-x-20">
+              <div class="experience-item grid grid-cols-[60px_minmax(0,1fr)] md:grid-cols-[80px_minmax(0,1fr)] items-start gap-x-4 lg:gap-x-6 gap-y-3 max-w-2xl relative before:hidden md:before:block before:absolute before:bottom-0 before:top-[5.5rem] before:left-7 before:w-[1px] before:h-[calc(100%-50px)] before:bg-secondary opacity-0 transform-[translateX(5rem)]">
                 <a
                   href={job.data.website}
                   rel="noreferer noopener"
-                  class="shrink-0"
+                  class="justify-self-start"
                 >
                   <img
                     src={job.data.logo.src.src}
@@ -50,10 +50,10 @@ const experience = await Promise.all(
                         ? "Present"
                         : ""}
                   </small>
-                  <article>
-                    <job.Content />
-                  </article>
                 </div>
+                <article class="experience-description col-span-2 md:col-span-1 md:col-start-2">
+                  <job.Content />
+                </article>
               </div>
             ))
           }
@@ -64,13 +64,12 @@ const experience = await Promise.all(
       >
         <h3 class="font-bold text-xl mb-2">My Skills</h3>
         <p class="text-zinc-400 max-w-lg mb-4">
-          I&apos;ve spent more than 3 years working on my skills. In no
-          particular order, here are a few of them:
+          I work across full-stack development, applied AI, event-driven systems and cloud infrastructure.
         </p>
         <ul class="flex flex-wrap gap-2 md:gap-5">
           {
             SKILLS.map((skill) => (
-              <li class="skill-item border font-semibold border-dashed border-secondary duration-500 hover:bg-primary-lighter px-2 md:px-4 py-2 cursor-default transform scale-50 opacity-0">
+              <li class="skill-item border font-semibold border-dashed border-secondary duration-500 hover:bg-primary-lighter px-2 md:px-4 py-2 cursor-default transform-[scale(0.5)] opacity-0">
                 {skill}
               </li>
             ))
@@ -80,5 +79,20 @@ const experience = await Promise.all(
     </div>
   </Container>
 </section>
+
+<style>
+  .experience-description > :global(* + *) {
+    margin-top: 0.75rem;
+  }
+
+  .experience-description :global(ul) {
+    list-style: disc;
+    padding-left: 1rem;
+  }
+
+  .experience-description :global(li + li) {
+    margin-top: 0.5rem;
+  }
+</style>
 
 <script src="../../../utils/animateExperience.ts"></script>

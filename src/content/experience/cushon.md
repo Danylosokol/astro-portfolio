@@ -1,14 +1,18 @@
 ---
 role: "Software Engineer"
-company: "NatWest Cushon"
-website: "https://www.cushon.co.uk/"
+company: "NatWest Group"
+website: "https://www.natwest.com/business/business-services/cushon.html"
 dateStart: "04/01/2025"
-dateEnd: ""
+dateEnd: "12/31/2025"
 logo: {
-  src: "../../assets/img/pages/homepage/exprience/cushon.webp",
-  alt: "NatWest Cushon logo"
+  src: "../../assets/img/pages/homepage/exprience/natwest.webp",
+  alt: "NatWest Group logo"
 }
 ---
 
-At NatWest Cushon, a fintech company backed by NatWest Group and serving over 650,000 members across 21,000 employers, I’m contributing to the development of secure and scalable platforms for workplace pensions and savings. Working across a modern stack including TypeScript, PHP, Golang, React.js and AWS, I’m helping to build technology that supports long-term financial wellbeing and makes investing more accessible.
+Worked within NatWest Cushon, a workplace pensions and savings fintech now operating as Cushon under WTW and serving 755k+ members.
 
+- Developed web and mobile pension transfer features for Iris, a digital financial assistant, increasing monthly transfers by 36%.
+- Migrated the employer platform to a monorepo with containerisation, CI/CD and observability, cutting feature delivery time by 80%.
+- Developed and enhanced 6+ WCAG AA-compliant reusable components, contributing to adoption across 3 web platforms.
+- Provided technical guidance to junior engineers, helping build platform expertise and identify growth opportunities.

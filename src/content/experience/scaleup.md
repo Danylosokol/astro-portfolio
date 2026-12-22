@@ -10,4 +10,7 @@ logo: {
 }
 ---
 
-Developed and maintained websites (e.g. scaleup.agency, hrhub.sk, scaleupacademy.sk) using NextJS, Tailwind, MySQL, Stripe and Vercel. Developed a browser extension and extension-related web application to increase the efficiency of the recruitment team (JS, React, NodeJS, Express, MongoDB, MySQL, App Engine). Streamlined reporting by developing a React-based MVP application (MUI, NodeJS, MongoDB). Worked on a versatile scraping application using React, NodeJS, Express and MongoDB.
+SCALEUP. is an outsourcing company with clients including Jaguar Land Rover, Stripe, Blockmate Ventures and Global App Testing.
+
+- Built an internal recruitment web app and Chrome extension, enabling ~3x faster candidate profile processing.
+- Built 5+ websites with custom CMS, Stripe and Google Maps integrations, enabling \~3x faster publishing and \~2x faster loading.

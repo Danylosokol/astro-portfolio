@@ -10,4 +10,18 @@ logo: {
 }
 ---
 
-At ScreenCloud, a global digital signage provider partnered with Microsoft and Google, I worked across both product and marketing teams to build scalable applications and drive measurable business impact. I contributed to a unified backend platform powering over 100 integrations, migrating key apps like Slack and MS Teams to a shared API and resolving RSS duplication issues. I added accessibility features like auto-captioning for video content and improved performance across integrations used by 2,000+ daily users. On the marketing side, I led the development of 30+ core website pages and 50+ reusable components, boosting conversion rates by 30%, reducing CMS costs by $6,500/year, and improving performance by 25%. I also built a Stream Deck plugin enabling 20x faster content updates for a 100+ screen network, and launched a WordPress plugin delivering a 75% faster publishing experience. My work spanned a full-stack tech stack including Node.js, TypeScript, React.js, Next.js, AWS, PHP, GraphQL, SCSS, and Prismic.
+ScreenCloud is a global digital signage solution provider, serving over 10,000 customers and partnered with Microsoft and Google.
+
+Developed digital signage applications used by 2k+ users daily, alongside content delivery integrations.
+
+- Migrated 5 key apps to a unified backend API, improving consistency and reducing integration maintenance overhead.
+- Resolved RSS feed duplication issue, reducing duplicate content by ~25% across key integrations.
+- Added auto-captioning to Slack and MS Teams integrations, improving accessibility and engagement in the most-used apps.
+- Built a Stream Deck plugin for a high-profile client’s 100+ screen network, enabling 20x faster content posting.
+- Implemented a WordPress plugin that allows users to post content to screens, delivering a 75% faster posting experience.
+
+Developed the main ScreenCloud website, serving ~5k daily visitors.
+
+- Implemented 30+ core pages and 50+ modular components, increasing conversion rates by ~30%.
+- Reduced annual CMS costs by $6,500+ and improved site performance by an average of 25%.
+- Implemented form data enrichment and demo booking workflows, accelerating sales outreach by more than 10x.

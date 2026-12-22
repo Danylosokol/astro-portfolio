@@ -1,6 +1,19 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000000;
+  --color-secondary: #333333;
+  --color-primary-lighter: #222222;
+  --color-primary-bright: #ffffff;
+  --color-secondary-bright: #ffffff99;
+  --color-accent-wrong: #ff0000;
+  --color-accent-right: #37ff00;
+  --color-zinc-400: #a1a1aa;
+  --color-green-500: #22c55e;
+  --color-red-500: #ef4444;
+  --background-image-gradient-radial: radial-gradient(var(--tw-gradient-stops));
+  --background-image-gradient-conic: conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops));
+}
 
 * {
   scroll-behavior: smooth;
