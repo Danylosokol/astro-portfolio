@@ -39,7 +39,7 @@ const socials = HERO.socials;
         <ul class="flex flex-wrap items-center gap-x-6">
           {
             socialsKeys.map((social) => (
-              <li class="social-link opacity-0">
+              <li class="social-link" data-reveal="social">
                 <a
                   href={socials[social].href}
                   target="_blank"
@@ -70,5 +70,3 @@ const socials = HERO.socials;
     </div>
   </Container>
 </section>
-
-<script src="../../../utils/animateHero.ts"></script>

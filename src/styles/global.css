@@ -15,8 +15,30 @@
   --background-image-gradient-conic: conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops));
 }
 
-* {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .motion-enabled [data-reveal] {
+    opacity: 0.65;
+    transform: translateY(16px);
+    transition: opacity 380ms ease-out, transform 380ms ease-out, background-color 200ms ease-out;
+    transition-delay: var(--reveal-delay, 0ms), var(--reveal-delay, 0ms), 0ms;
+  }
+
+  .motion-enabled [data-reveal="social"] {
+    transform: translateX(-16px);
+  }
+
+  .motion-enabled [data-reveal="skill"] {
+    transform: scale(0.92);
+  }
+
+  .motion-enabled [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 body {
@@ -27,7 +49,6 @@ a {
   outline: none;
 }
 
-/* Change Autocomplete styles in Chrome*/
 input:-webkit-autofill,
 input:-webkit-autofill:hover,
 input:-webkit-autofill:focus,
@@ -45,7 +66,6 @@ select:-webkit-autofill:focus {
   color: white;
 }
 
-/* Hide reCAPTCHA badge */
 .grecaptcha-badge {
   display: none !important;
 }
